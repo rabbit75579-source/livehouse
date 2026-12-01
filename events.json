@@ -1,5 +1,21 @@
 [
   {
+    "date": "2025-12-11",
+    "venue": "revolver",
+    "name": "Spaceoutcomet × 駿平Shunpei (JP) from BAMemoment × 姚可傑(東方快車)Et...... × Artax Dies × 號¡Vamos! × Pink Shabab (UK) × 羅斯福放送DJs-Han Chen & OZ, Spykee, Dino × Green Milk From The Planet Orange (JP) × MAD BAD JOHNSON-齊藤浩太 Kota Saito from GLDN (JP) × DAM (JP) × 盜魂 Soul Heist × 頭部組成者 HEAD COMPOSER × 宅邦戰隊 OTAKUNI",
+    "time": "19:30",
+    "price": "",
+    "source_ig": "revolvertaipei"
+  },
+  {
+    "date": "2025-12-12",
+    "venue": "legacy",
+    "name": "戴曉君 Sauljaljui × 小球（莊鵑瑛） × Yoyo 岑寧兒 × Haezee 黃瑋昕 × 鄭怡",
+    "time": "",
+    "price": "",
+    "source_ig": "legacy_taiwan"
+  },
+  {
     "date": "2026-01-01",
     "venue": "legacy",
     "name": "KOKOROKO",
@@ -816,11 +832,27 @@
     "source_ig": "revolvertaipei"
   },
   {
+    "date": "2026-11-28",
+    "venue": "wildlab",
+    "name": "野地方 WE ARE BACK",
+    "time": "16:00",
+    "price": "",
+    "source_ig": "wildlab.tw"
+  },
+  {
     "date": "2026-11-29",
     "venue": "pipe",
     "name": "!CON",
     "time": "19:00",
     "price": "",
+    "source_ig": "pipe_live_music"
+  },
+  {
+    "date": "2026-12-04",
+    "venue": "pipe",
+    "name": "GAG × DEFEAT THE GIANT × TOXIC BALD × AHAMA Y",
+    "time": "19:30",
+    "price": "$900",
     "source_ig": "pipe_live_music"
   },
   {
